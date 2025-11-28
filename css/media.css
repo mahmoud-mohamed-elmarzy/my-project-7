@@ -1,0 +1,97 @@
+@media (max-width: 1000px) {
+  .grid {
+    display: block;
+  }
+  .turnaround {
+    border-radius: 0;
+  }
+  .overesflow {
+    max-height: 100vh;
+  }
+    .dropdown-menu {
+    width: 100% !important;
+  }
+  .drop-develoment {
+    left: 0 !important;
+    right:0 !important;
+  }
+  .btnes-nav{
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 1249px) {
+  .active-linkes {
+    flex-direction: column !important;
+  }
+  .btnes-nav button {
+    width: 100%;
+  }
+  .btnes-nav button:nth-child(1) {
+    border: 1px solid gray !important;
+    border-radius: 20px;
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  .title-page {
+    width: 100% !important;
+  }
+  #Comprehensive h2 {
+    font-size: 2rem;
+  }
+  .fade .grid,
+  .Solutions .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fade .grid .grid-col1,
+  .Solutions .grid .grid-col1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+  .fade .grid .grid-col2,
+  .Solutions .grid .grid-col2 {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+  }
+  .fade .grid .grid-col3,
+  .Solutions .grid .grid-col3 {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+  .fade .grid .grid-col11,
+  .Solutions .grid .grid-col11 {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+  }
+  .fade .grid .grid-col22,
+  .Solutions .grid .grid-col22 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+  .fade .grid .grid-col33,
+  .Solutions .grid .grid-col33 {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+  }
+  .dropdown-menu {
+    width: 90vw;
+  }
+  .drop-develoment {
+    left: -25vw !important;
+    right: 40% !important;
+  }
+}
+@media (min-width: 1250px) {
+  .headering,
+  .Digital,
+  .Comprehensive,
+  .Cutting,
+  .Clients,
+  .Frequently,
+  .Ready,
+  .footer {
+    max-width: 100%;
+  }
+}
